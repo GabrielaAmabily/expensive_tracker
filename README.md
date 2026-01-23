@@ -1,6 +1,6 @@
 # expense_tracker
 
-A new Flutter project.
+App de controle despesas 
 
 ## Getting Started
 
